@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <header class="min-h-screen bg-gradient-to-r from-purple-600 to-indigo-700 text-white">
+
+        <!-- Navbar -->
+        <nav class="container mx-auto flex flex-col md:flex-row justify-between items-center px-6 py-5">
+
+            <div class="text-2xl font-bold mb-4 md:mb-0">
+                ApKi-email
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-6 mb-4 md:mb-0">
+                <a href="#" class="hover:text-yellow-300 transition">Home</a>
+                <a href="#" class="hover:text-yellow-300 transition">Plans</a>
+                <a href="#" class="hover:text-yellow-300 transition">Gallery</a>
+                <a href="#" class="hover:text-yellow-300 transition">Contact</a>
+            </div>
+
+            <div class="flex gap-4">
+                <a href="#" class="px-4 py-2 border border-white rounded-lg hover:bg-white hover:text-indigo-700 transition">
+                    Sign In
+                </a>
+
+                <a href="#" class="px-4 py-2 bg-white text-indigo-700 rounded-lg hover:bg-gray-200 transition">
+                    Sign Up
+                </a>
+            </div>
+
+        </nav>
+
+        <!-- Hero Section -->
+        <div class="container mx-auto px-6 flex flex-col justify-center items-center text-center min-h-[80vh]">
+
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight">
+                Let's <br>
+                <span class="text-yellow-300">Read</span><br>
+                Together
+            </h1>
+
+            <p class="max-w-2xl mt-6 text-sm sm:text-base md:text-lg text-gray-100">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus nobis aperiam ratione voluptatem adipisci ad
+                consequatur voluptatum distinctio temporibus nulla
+                doloremque ullam saepe veritatis maxime commodi.
+            </p>
+
+            <!-- Email Form -->
+            <form class="mt-8 w-full max-w-xl">
+                <div class="flex flex-col sm:flex-row gap-3">
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        class="flex-1 px-4 py-3 rounded-lg text-black outline-none"
+                    >
+
+                    <button
+                        type="submit"
+                        class="bg-yellow-400 text-black font-semibold px-6 py-3 rounded-lg hover:bg-yellow-300 transition"
+                    >
+                        Send
+                    </button>
+
+                </div>
+            </form>
+
+        </div>
+
+    </header>
+
+</body>
+</html>
